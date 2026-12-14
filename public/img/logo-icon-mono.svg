@@ -1,0 +1,5 @@
+<svg class="brand-logo icon mono" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"  style="color:#F8FAFC" role="img" aria-label="MAFIA">
+  <polygon points="50,4 91,27 91,73 50,96 9,73 9,27" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="50,12 84,31 84,69 50,88 16,69 16,31" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="28,70 28,32 37,32 50,52 63,32 72,32 72,70 63,70 63,47 53,63 47,63 37,47 37,70" fill="currentColor"/>
+  <polygon points="50,62 54.2,70 50,86 45.8,70" fill="currentColor"/></svg>

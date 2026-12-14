@@ -1,0 +1,15 @@
+<svg class="brand-logo compact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 90"   role="img" aria-label="MAFIA"><defs>
+  <linearGradient id="mf-s" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="100"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".55" stop-color="#C5CBD5"/><stop offset="1" stop-color="#8B94A5"/></linearGradient>
+  <linearGradient id="mf-r" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="88"><stop offset="0" stop-color="#DC2626"/><stop offset="1" stop-color="#B91C1C"/></linearGradient>
+  <linearGradient id="mf-w" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="60"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".6" stop-color="#C5CBD5"/><stop offset="1" stop-color="#8B94A5"/></linearGradient>
+  <radialGradient id="mf-g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#DC2626" stop-opacity=".35"/><stop offset="1" stop-color="#DC2626" stop-opacity="0"/></radialGradient>
+</defs><g transform="translate(0 5) scale(.8)"><circle cx="50" cy="52" r="44" fill="url(#mf-g)"/>
+  <polygon points="50,4 91,27 91,73 50,96 9,73 9,27" fill="#151A24" stroke="url(#mf-s)" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="50,12 84,31 84,69 50,88 16,69 16,31" fill="#080B12" stroke="#DC2626" stroke-opacity=".7" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="28,70 28,32 37,32 50,52 63,32 72,32 72,70 63,70 63,47 53,63 47,63 37,47 37,70" fill="url(#mf-s)"/>
+  <polygon points="50,62 54.2,70 50,86 45.8,70" fill="url(#mf-r)"/></g>
+        <g transform="translate(98 19) scale(.9)"><g transform="translate(0 0)"><path d="M3 56 V4 L22 36 L41 4 V56" fill="none" stroke="url(#mf-w)" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/></g>
+  <g transform="translate(58 0)"><path d="M2 56 L22 4 L42 56" fill="none" stroke="url(#mf-w)" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/><path d="M12 41 H32" fill="none" stroke="#DC2626" stroke-width="5" stroke-linecap="butt"/></g>
+  <g transform="translate(116 0)"><path d="M3 56 V4 H40 M3 29 H31" fill="none" stroke="url(#mf-w)" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/></g>
+  <g transform="translate(172 0)"><path d="M12 4 V56" fill="none" stroke="url(#mf-w)" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/></g>
+  <g transform="translate(210 0)"><path d="M2 56 L22 4 L42 56" fill="none" stroke="url(#mf-w)" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/><path d="M12 41 H32" fill="none" stroke="#DC2626" stroke-width="5" stroke-linecap="butt"/></g></g></svg>

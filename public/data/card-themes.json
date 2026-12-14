@@ -1,0 +1,89 @@
+{
+  "default": "classic",
+  "themes": [
+    {
+      "id": "classic",
+      "name": { "en": "Classic Mafia", "ar": "المافيا الكلاسيكية" },
+      "desc": { "en": "Black cards with red and silver. The original look.", "ar": "بطاقات سوداء بلمسات حمراء وفضية. الشكل الأصلي." },
+      "swatch": ["#0B0C10", "#B91C1C", "#C5CBD5"],
+      "vars": {
+        "--ct-face1": "#1b1d26", "--ct-face2": "#0a0b10", "--ct-border": "#C5CBD5", "--ct-border2": "#6c7384",
+        "--ct-mafia1": "#B91C1C", "--ct-mafia2": "#4a0b0b", "--ct-good1": "#3d4658", "--ct-good2": "#1b202b",
+        "--ct-ink": "#F8FAFC", "--ct-text": "#d8dce4", "--ct-accent": "#DC2626", "--ct-glow": "rgba(220,38,38,.45)",
+        "--ct-radius": "14px", "--ct-title-ff": "var(--ff-head)", "--ct-title-track": ".16em", "--ct-art-filter": "none",
+        "--ct-sheen": ".5", "--ct-flip": "900ms", "--ct-border-w": "2px", "--ct-back1": "#0b0c10", "--ct-back2": "#1b1d26"
+      },
+      "back": { "pattern": "lattice" }, "ornament": "corners", "hover": "lift", "reveal": "flash"
+    },
+    {
+      "id": "crimson",
+      "name": { "en": "Crimson", "ar": "قرمزي" },
+      "desc": { "en": "Deep velvet red with a burning edge.", "ar": "أحمر مخملي عميق بحافة متوهجة." },
+      "swatch": ["#2a0509", "#E0425A", "#FFB3BD"],
+      "vars": {
+        "--ct-face1": "#3a0710", "--ct-face2": "#12020a", "--ct-border": "#E0425A", "--ct-border2": "#8e1b2e",
+        "--ct-mafia1": "#C81E3A", "--ct-mafia2": "#4a0613", "--ct-good1": "#8a3550", "--ct-good2": "#35121f",
+        "--ct-ink": "#FFE3E7", "--ct-text": "#f3c7cf", "--ct-accent": "#FF5A6E", "--ct-glow": "rgba(255,90,110,.5)",
+        "--ct-radius": "16px", "--ct-title-ff": "var(--ff-head)", "--ct-title-track": ".12em", "--ct-art-filter": "saturate(1.1) contrast(1.05)",
+        "--ct-sheen": ".6", "--ct-flip": "1000ms", "--ct-border-w": "2px", "--ct-back1": "#1a0409", "--ct-back2": "#4a0613"
+      },
+      "back": { "pattern": "rays" }, "ornament": "flourish", "hover": "glow", "reveal": "ember"
+    },
+    {
+      "id": "gold",
+      "name": { "en": "Luxury Gold", "ar": "الذهب الفاخر" },
+      "desc": { "en": "Black lacquer framed in polished gold.", "ar": "طلاء أسود بإطار ذهبي لامع." },
+      "swatch": ["#14110a", "#E6C36B", "#8a6a24"],
+      "vars": {
+        "--ct-face1": "#2b2210", "--ct-face2": "#0f0c06", "--ct-border": "#E6C36B", "--ct-border2": "#8a6a24",
+        "--ct-mafia1": "#8E1728", "--ct-mafia2": "#33080f", "--ct-good1": "#9a7a2c", "--ct-good2": "#33270c",
+        "--ct-ink": "#F6E3A8", "--ct-text": "#e8d9b0", "--ct-accent": "#F5D98B", "--ct-glow": "rgba(245,217,139,.45)",
+        "--ct-radius": "14px", "--ct-title-ff": "var(--ff-head)", "--ct-title-track": ".18em", "--ct-art-filter": "sepia(.15) saturate(1.1)",
+        "--ct-sheen": ".7", "--ct-flip": "1100ms", "--ct-border-w": "3px", "--ct-back1": "#0f0c06", "--ct-back2": "#2b2210"
+      },
+      "back": { "pattern": "ornate" }, "ornament": "corners", "hover": "tilt", "reveal": "rise"
+    },
+    {
+      "id": "midnight",
+      "name": { "en": "Midnight", "ar": "منتصف الليل" },
+      "desc": { "en": "Navy glass with electric blue light.", "ar": "زجاج كحلي بضوء أزرق كهربائي." },
+      "swatch": ["#070d1f", "#4C8DFF", "#9BC3FF"],
+      "vars": {
+        "--ct-face1": "#0e1b3d", "--ct-face2": "#050a18", "--ct-border": "#4C8DFF", "--ct-border2": "#24489a",
+        "--ct-mafia1": "#6f2cff", "--ct-mafia2": "#1a0b4a", "--ct-good1": "#1f6fe0", "--ct-good2": "#0a2350",
+        "--ct-ink": "#E6F0FF", "--ct-text": "#b9cdf2", "--ct-accent": "#6FB1FF", "--ct-glow": "rgba(79,150,255,.55)",
+        "--ct-radius": "18px", "--ct-title-ff": "var(--ff-body)", "--ct-title-track": ".14em", "--ct-art-filter": "saturate(1.05) hue-rotate(-6deg)",
+        "--ct-sheen": ".55", "--ct-flip": "850ms", "--ct-border-w": "2px", "--ct-back1": "#050a18", "--ct-back2": "#0e1b3d"
+      },
+      "back": { "pattern": "grid" }, "ornament": "thin", "hover": "glow", "reveal": "flash"
+    },
+    {
+      "id": "gothic",
+      "name": { "en": "Gothic", "ar": "قوطي" },
+      "desc": { "en": "Charcoal and violet with ornamental tracery.", "ar": "فحمي وبنفسجي بزخارف قوطية." },
+      "swatch": ["#15121c", "#9b7ad6", "#C4A7FF"],
+      "vars": {
+        "--ct-face1": "#2a2037", "--ct-face2": "#0d0a12", "--ct-border": "#9b7ad6", "--ct-border2": "#4d3a73",
+        "--ct-mafia1": "#7b1e4a", "--ct-mafia2": "#2a0a1b", "--ct-good1": "#5a3f8e", "--ct-good2": "#1d1430",
+        "--ct-ink": "#EADFFF", "--ct-text": "#cdbbea", "--ct-accent": "#C4A7FF", "--ct-glow": "rgba(155,122,214,.5)",
+        "--ct-radius": "12px", "--ct-title-ff": "var(--ff-head)", "--ct-title-track": ".2em", "--ct-art-filter": "contrast(1.08) saturate(.95)",
+        "--ct-sheen": ".4", "--ct-flip": "1000ms", "--ct-border-w": "3px", "--ct-back1": "#0d0a12", "--ct-back2": "#2a2037"
+      },
+      "back": { "pattern": "gothic" }, "ornament": "rune", "hover": "tilt", "reveal": "ink"
+    },
+    {
+      "id": "minimal",
+      "name": { "en": "Minimal", "ar": "بسيط" },
+      "desc": { "en": "Flat, quiet and distraction free.", "ar": "مسطّح وهادئ وخالٍ من التشتيت." },
+      "swatch": ["#14161c", "#3a3f4b", "#F8FAFC"],
+      "vars": {
+        "--ct-face1": "#171a21", "--ct-face2": "#12141a", "--ct-border": "#4a5060", "--ct-border2": "#2a2e38",
+        "--ct-mafia1": "#8f2a2a", "--ct-mafia2": "#2a1414", "--ct-good1": "#2f4a5c", "--ct-good2": "#151f27",
+        "--ct-ink": "#F8FAFC", "--ct-text": "#b4bac6", "--ct-accent": "#F8FAFC", "--ct-glow": "rgba(248,250,252,.18)",
+        "--ct-radius": "10px", "--ct-title-ff": "var(--ff-body)", "--ct-title-track": ".06em", "--ct-art-filter": "grayscale(.35) contrast(1.05)",
+        "--ct-sheen": "0", "--ct-flip": "500ms", "--ct-border-w": "1px", "--ct-back1": "#12141a", "--ct-back2": "#171a21"
+      },
+      "back": { "pattern": "plain" }, "ornament": "none", "hover": "lift", "reveal": "fade"
+    }
+  ]
+}

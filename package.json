@@ -1,0 +1,17 @@
+{
+  "name": "mafia-midnight-gothic",
+  "version": "1.0.0",
+  "description": "MAFIA \u2014 Midnight Gothic Edition. Real-time multiplayer Mafia with a server-side Game Master. Arabic + English.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "bots": "node --disable-warning=ExperimentalWarning tools/bots.mjs",
+    "solo": "node --disable-warning=ExperimentalWarning tools/solo.mjs"
+  }
+}

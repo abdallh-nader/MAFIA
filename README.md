@@ -100,4 +100,5 @@ The night narration plays recordings from `public/audio/narrator/` (listed in `m
 ## Night order
 Every night (from night 2; night 1 is quiet) runs in this fixed order, each role opening its eyes only in its own step: Mafia Boss (assassination) → Silencer (optional) → Sheikh (guess) → Doctor (heal) → Good Sniper (fire or keep the bullet; a wrong target costs his life). The Mayor only reveals in the morning. Cards-only games use the same script, and when a Good Boy falls the host records the player he takes with him.
 #   M A F I A  
+ #   p o w e r - g y m  
  

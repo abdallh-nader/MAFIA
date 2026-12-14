@@ -1,0 +1,65 @@
+{
+  "default": "midnight",
+  "environments": [
+    {
+      "id": "midnight",
+      "name": { "en": "Midnight Noir", "ar": "ليل أسود" },
+      "desc": { "en": "The default: cold steel, silver light and a single red thread.", "ar": "الافتراضي: فولاذ بارد وضوء فضي وخيط أحمر واحد." },
+      "swatch": ["#080B12", "#C5CBD5", "#DC2626"],
+      "particles": "dust", "moon": true, "sound": 1,
+      "vars": {
+        "--obsidian": "#080B12", "--charcoal": "#151A24", "--surface": "#1d2330", "--gold": "#C5CBD5", "--accent-rgb": "197,203,213", "--mafia": "#B91C1C",
+        "--atm-a": "#161d2c", "--atm-b": "#0b0f18", "--atm-c": "#06080d", "--atm-day-a": "#2b2a33", "--atm-day-b": "#14131a", "--atm-day-c": "#09080c",
+        "--moon-core": "#f4f7ff", "--moon-mid": "#cfd7ea", "--moon-edge": "#9aa6c0", "--moon-glow": "190,205,240", "--fog": "150,165,200", "--vig": ".65"
+      }
+    },
+    {
+      "id": "cathedral",
+      "name": { "en": "Gothic Cathedral", "ar": "الكاتدرائية القوطية" },
+      "desc": { "en": "Candle gold, burgundy shadows and drifting embers.", "ar": "ذهب الشموع وظلال عنابية وجمرات متطايرة." },
+      "swatch": ["#090A0F", "#C9A45C", "#8E1728"],
+      "particles": "ember", "moon": true, "sound": 0.94,
+      "vars": {
+        "--obsidian": "#090A0F", "--charcoal": "#171923", "--surface": "#20212B", "--gold": "#C9A45C", "--accent-rgb": "201,164,92", "--mafia": "#9B2335",
+        "--atm-a": "#1a1c2a", "--atm-b": "#0c0d14", "--atm-c": "#07080c", "--atm-day-a": "#3a2c26", "--atm-day-b": "#1a1418", "--atm-day-c": "#0a0809",
+        "--moon-core": "#fffbe9", "--moon-mid": "#d9cfa6", "--moon-edge": "#b9ad82", "--moon-glow": "240,232,190", "--fog": "160,165,190", "--vig": ".65"
+      }
+    },
+    {
+      "id": "harbor",
+      "name": { "en": "Foggy Harbor", "ar": "الميناء الضبابي" },
+      "desc": { "en": "Cold sea fog, teal light and endless rain.", "ar": "ضباب بحري بارد وضوء مخضرّ ومطر لا ينقطع." },
+      "swatch": ["#0a1319", "#8FB7C9", "#2f6f7f"],
+      "particles": "rain", "moon": false, "sound": 0.9,
+      "vars": {
+        "--obsidian": "#081015", "--charcoal": "#112029", "--surface": "#182b36", "--gold": "#8FB7C9", "--accent-rgb": "143,183,201", "--mafia": "#A8323E",
+        "--atm-a": "#14303b", "--atm-b": "#0a1a22", "--atm-c": "#060e13", "--atm-day-a": "#2c3f44", "--atm-day-b": "#14232a", "--atm-day-c": "#080f12",
+        "--moon-core": "#e7f6ff", "--moon-mid": "#b9d6e4", "--moon-edge": "#8fb0c0", "--moon-glow": "150,200,220", "--fog": "120,175,190", "--vig": ".7"
+      }
+    },
+    {
+      "id": "manor",
+      "name": { "en": "Crimson Manor", "ar": "القصر القرمزي" },
+      "desc": { "en": "A haunted house lit by a blood moon.", "ar": "بيت مسكون يضيئه قمر دموي." },
+      "swatch": ["#14070b", "#E58A8A", "#B91C1C"],
+      "particles": "ember", "moon": true, "sound": 0.88,
+      "vars": {
+        "--obsidian": "#10060a", "--charcoal": "#220f16", "--surface": "#2e1620", "--gold": "#E58A8A", "--accent-rgb": "229,138,138", "--mafia": "#C2273D",
+        "--atm-a": "#33121b", "--atm-b": "#18080e", "--atm-c": "#0a0306", "--atm-day-a": "#4a2420", "--atm-day-b": "#22100f", "--atm-day-c": "#0d0605",
+        "--moon-core": "#ffd9c4", "--moon-mid": "#e8845f", "--moon-edge": "#b34a36", "--moon-glow": "255,110,80", "--fog": "210,110,120", "--vig": ".72"
+      }
+    },
+    {
+      "id": "frost",
+      "name": { "en": "Frozen Night", "ar": "ليلة متجمدة" },
+      "desc": { "en": "Silent snowfall under a pale winter moon.", "ar": "ثلج صامت تحت قمر شتوي شاحب." },
+      "swatch": ["#0b1118", "#BFE3FF", "#5aa0d6"],
+      "particles": "snow", "moon": true, "sound": 1.08,
+      "vars": {
+        "--obsidian": "#080e15", "--charcoal": "#121c27", "--surface": "#1a2836", "--gold": "#BFE3FF", "--accent-rgb": "191,227,255", "--mafia": "#B3263A",
+        "--atm-a": "#1b2c3f", "--atm-b": "#0d1722", "--atm-c": "#070c13", "--atm-day-a": "#33445a", "--atm-day-b": "#182230", "--atm-day-c": "#090d13",
+        "--moon-core": "#ffffff", "--moon-mid": "#dcefff", "--moon-edge": "#a8c9e6", "--moon-glow": "190,225,255", "--fog": "170,205,235", "--vig": ".6"
+      }
+    }
+  ]
+}

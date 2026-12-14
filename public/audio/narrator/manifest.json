@@ -1,0 +1,41 @@
+{
+  "voice": {
+    "language": "ar",
+    "model": "eleven_multilingual_v2",
+    "note": "Same voice id for every clip. Generate with: node tools/gen-narrator.mjs"
+  },
+  "clips": {
+    "sleep": {
+      "file": "night/sleep.mp3",
+      "text": "حلّ الليل... الجميع يغمض عينيه."
+    },
+    "meet": {
+      "file": "night/meet.mp3",
+      "text": "المافيا، افتحوا أعينكم... وتعرّفوا على بعضكم. ثم أغمضوا أعينكم."
+    },
+    "kill": {
+      "file": "mafia/kill.mp3",
+      "text": "شيخ المافيا، افتح عينيك... اختر لاعباً لاغتياله هذه الليلة."
+    },
+    "silence": {
+      "file": "silencer/silence.mp3",
+      "text": "مافيا التسكيت، افتح عينيك... هل تريد إسكات أحد اللاعبين هذه الليلة؟ اختر لاعباً أو تخطَّ هذه الخطوة."
+    },
+    "investigate": {
+      "file": "sheikh/investigate.mp3",
+      "text": "الشيخ، افتح عينيك... اختر لاعباً لتكشف إن كان من المافيا أم لا."
+    },
+    "protect": {
+      "file": "doctor/protect.mp3",
+      "text": "الدكتور، افتح عينيك... اختر لاعباً لحمايته هذه الليلة."
+    },
+    "shoot": {
+      "file": "sniper/shoot.mp3",
+      "text": "قناص الصالحين، افتح عينيك... هل تريد استخدام طلقتك هذه الليلة؟ اختر لاعباً أو احتفظ بطلقتك لليلة أخرى."
+    },
+    "dawn": {
+      "file": "night/dawn.mp3",
+      "text": "انتهت جميع الأدوار الليلية... الجميع يفتح عينيه."
+    }
+  }
+}

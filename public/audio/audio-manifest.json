@@ -1,0 +1,26 @@
+{
+  "sfx": {
+    "bell": "/audio/effects/bell.mp3",
+    "impact": "/audio/effects/impact.mp3",
+    "shot": "/audio/effects/shot.mp3",
+    "flip": "/audio/effects/flip.mp3",
+    "reveal": "/audio/effects/reveal.mp3",
+    "tick": "/audio/effects/tick.mp3",
+    "click": "/audio/effects/click.mp3",
+    "win": "/audio/effects/win.mp3",
+    "lose": "/audio/effects/lose.mp3",
+    "whisper": "/audio/effects/whisper.mp3",
+    "night_fall": "/audio/effects/night_fall.mp3",
+    "wake": "/audio/effects/wake.mp3",
+    "confirm": "/audio/effects/confirm.mp3",
+    "vote_start": "/audio/effects/vote_start.mp3",
+    "eliminate": "/audio/effects/eliminate.mp3"
+  },
+  "music": {
+    "menu": "/audio/music/lobby/menu.mp3",
+    "night": "/audio/music/night/night.mp3",
+    "day": "/audio/music/day/day.mp3",
+    "voting": "/audio/music/voting/voting.mp3",
+    "final": "/audio/music/final/final.mp3"
+  }
+}
